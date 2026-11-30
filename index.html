@@ -238,6 +238,14 @@ h2{font-weight:800;letter-spacing:-.02em;line-height:1.2}
 .slide[data-title="海报设计 · 系列与企业"] .zoom-grid{grid-template-columns:repeat(3,minmax(0,1fr))!important;gap:14px!important;max-width:660px;margin-left:auto!important;margin-right:auto!important}
 .slide[data-title="海报设计 · 系列与企业"] .art{max-width:100%!important;max-height:300px!important}
 .slide[data-title="海报设计 · 系列与企业"] .quote{display:none!important}
+@media(max-width:700px){
+  .slide[data-title="AIGC 工作流与咒语"] .zoom-grid{grid-template-columns:1fr!important}
+  .slide[data-title="AIGC 工作流与咒语"] .workflow-left{gap:10px!important}
+}
+.slide[data-title="AIGC 工作流与咒语"] .workflow-left .art{max-height:230px!important}
+.slide[data-title="AIGC 工作流与咒语"] .workflow-left .art img{max-height:228px!important}
+.slide[data-title="AIGC 工作流与咒语"] .workflow-right .art{max-height:340px!important}
+.slide[data-title="AIGC 工作流与咒语"] .workflow-right .art img{max-height:338px!important}
 </style>
 </head>
 <body>
@@ -505,12 +513,12 @@ h2{font-weight:800;letter-spacing:-.02em;line-height:1.2}
       <div class="reveal"><div class="kicker">PROJECT 02 — Comfy UI 工作流 · Prompt</div></div>
       <div class="reveal mt2"><h1 class="mid">从咒语到成片<span class="grad">,</span> 流程可复用<span class="grad">.</span></h1></div>
       <div class="reveal"><div class="lead">Google Gemini 3 咒语生成 + 即梦生图操作 + Comfy UI 工作流，把一次性的生成变成可持续调用的资产。</div></div>
-      <div class="reveal mt"><div class="zoom-grid" style="display:grid;grid-template-columns:1.35fr .65fr;gap:16px">
-        <div><div class="art full paper" role="button" tabindex="0"><img src="assets/images/p16_87.jpeg" alt="Comfy UI 工作流" loading="lazy"></div><div class="cap"><b>Comfy UI</b>产品模特生成工作流</div></div>
-        <div style="display:grid;gap:14px;align-content:start">
+      <div class="reveal mt"><div class="zoom-grid workflow-grid" style="display:grid;grid-template-columns:.82fr 1.18fr;gap:16px;align-items:center">
+        <div class="workflow-left" style="display:grid;gap:14px;align-content:center">
+          <div><div class="art full paper" role="button" tabindex="0"><img src="assets/images/p16_87.jpeg" alt="Comfy UI 工作流" loading="lazy"></div><div class="cap"><b>Comfy UI</b>产品模特生成工作流</div></div>
           <div><div class="art wide paper" role="button" tabindex="0"><img src="assets/images/p17_90.jpeg" alt="Gemini 咒语展示" loading="lazy"></div><div class="cap"><b>Prompt</b>Google Gemini 3 咒语</div></div>
-          <div><div class="art wide paper" role="button" tabindex="0"><img src="assets/images/p17_91.jpeg" alt="即梦生图操作 1" loading="lazy"></div><div class="cap"><b>Generation</b>即梦生图操作</div></div>
         </div>
+        <div class="workflow-right"><div class="art wide paper" role="button" tabindex="0"><img src="assets/images/p17_91.jpeg" alt="即梦生图操作" loading="lazy"></div><div class="cap"><b>Generation</b>即梦生图操作</div></div>
       </div></div>
     </div>
   </section>
